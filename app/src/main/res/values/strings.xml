@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HW_4</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_next">Вперёд</string>
+    <string name="btn_finish">Завершить</string>
+    <string name="sort_title">Сортировка списка</string>
+    <string name="sort_subtitle">Как упорядочить тайтлы?</string>
+    <string name="sort_alpha">По алфавиту</string>
+    <string name="sort_id">По ID</string>
+    <string name="sort_date">По дате</string>
+    <string name="fab_desc">Открыть сортировку</string>
+    <string name="slide_image_desc">Иллюстрация онбординга</string>
+</resources>
